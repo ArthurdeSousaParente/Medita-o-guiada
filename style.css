@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+body { 
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2e3192, #477575);
+  font-family: 'Montserrat', sans-serif;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  overflow-y: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 600px;
+  animation: fade-in 1s ease-in-out;
+}
+
+/* Animação de entrada */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Título no topo */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+/* Escolha de duração */
+label {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  display: block;
+}
+
+select {
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.25);
+  color: rgb(0, 39, 83);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  appearance: none;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+select:hover {
+  background: rgba(255, 255, 255, 0.45);
+  transform: scale(1.05);
+}
+
+/* Círculo centralizado */
+.circle-container {
+  position: relative;
+  width: 100%;
+  max-width: 350px;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+  margin-bottom: 30px;
+}
+
+.circle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  transition: transform 4s ease-in-out, background 4s ease-in-out;
+  z-index: 0;
+  animation: gradient-shift 10s ease-in-out infinite;
+}
+
+/* Gradiente animado no círculo */
+@keyframes gradient-shift {
+  0% { background: linear-gradient(135deg, #89f7fe, #66a6ff); }
+  50% { background: linear-gradient(135deg, #6dd5ed, #2193b0); }
+  100% { background: linear-gradient(135deg, #89f7fe, #66a6ff); }
+}
+
+/* Textos distribuídos */
+.instruction {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.timer {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.cycles {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Botão */
+button {
+  margin-top: 10px;
+  padding: 12px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.45);
+  transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  h1 { font-size: 2rem; margin-bottom: 30px; }
+  .circle { width: 200px; height: 200px; }
+  .circle-container { height: 250px; margin-bottom: 20px; }
+  .instruction { font-size: 1.8rem; margin-bottom: 15px; }
+  .timer, .cycles { font-size: 1.5rem; margin-bottom: 10px; }
+  button, select { padding: 10px 20px; font-size: 1rem; }
+}

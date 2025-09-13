@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meditação Guiada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Meditação Guiada</h1>
+
+    <label for="duration">Escolha a duração:</label>
+    <select id="duration">
+      <option value="180">3 minutos</option>
+      <option value="300" selected>5 minutos</option>
+      <option value="600">10 minutos</option>
+    </select>
+
+    <div class="circle-container">
+      <div class="circle" id="circle"></div>
+    </div>
+
+    <div class="instruction" id="instruction">Clique em iniciar</div>
+    <div class="timer" id="timer">05:00</div>
+    <div class="cycles" id="cycles">Ciclos: 0</div>
+
+    <button id="toggle">Iniciar</button>
+  </div>
+
+<audio id="bg-sound" loop>
+  <source src="https://www.orangefreesounds.com/wp-content/uploads/2021/03/Nature-sounds-birds-and-rain.mp3" type="audio/mpeg">
+</audio>
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
